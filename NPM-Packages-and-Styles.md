@@ -25,3 +25,7 @@ For use during development of a node.js based application.
 nodemon will watch the files in the directory in which nodemon was started, and if any files change, nodemon will automatically restart your node application.
 
 nodemon does not require any changes to your code or method of development. nodemon simply wraps your node application and keeps an eye on any files that have changed. Remember that nodemon is a replacement wrapper for node, think of it as replacing the word "node" on the command line when you run your script.
+
+<br>
+# **Travis CI** [ [click] ](https://travis-ci.org/)
+Easily sync your GitHub projects with Travis CI and you’ll be testing your code in minutes!
